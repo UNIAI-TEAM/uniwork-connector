@@ -1,0 +1,14 @@
+{
+  "name": "uniwork",
+  "version": "1.0.0",
+  "description": "Find, create and update your team's tasks, projects, meetings and documents in UniWork.",
+  "author": {
+    "name": "Unicom Technology Solutions Company Limited",
+    "email": "contact@unicomhub.com"
+  },
+  "homepage": "https://uniworkos.com/docs/ai-assistants",
+  "repository": "https://github.com/UNIAI-TEAM/uniwork-connector",
+  "license": "MIT",
+  "keywords": ["tasks", "projects", "meetings", "documents", "work management", "team"],
+  "logo": "assets/logo.png"
+}
